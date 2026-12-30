@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giải tích 2 — VNU-UET | Cẩm nang học & ôn tập tương tác</title>
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu bài học">☰</button>
+      <a href="#roadmap" class="brand">
+        <span class="brand-mark">∫∫</span>
+        <span class="brand-text">
+          <strong>Giải tích 2</strong>
+          <small>VNU-UET Study Hub</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#roadmap" data-nav="roadmap">Lộ trình</a>
+        <a href="#lesson/1.1" data-nav="lesson">Bài học</a>
+        <a href="#practice" data-nav="practice">Bài tập (164)</a>
+        <a href="#formulas" data-nav="formulas">Công thức</a>
+        <a href="#labs" data-nav="labs">Mô phỏng</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" class="search-trigger" id="searchTrigger" aria-label="Tìm kiếm nhanh (Ctrl+K)">
+          <span class="search-ico">⌕</span>
+          <span class="search-label">Tìm bài, công thức, bài tập...</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell"></main>
+
+  <div id="searchModal" class="modal" hidden aria-modal="true" role="dialog" aria-label="Tìm kiếm toàn môn">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <div class="modal-search-bar">
+        <span>⌕</span>
+        <input type="text" id="searchInput" placeholder="Tìm bài học (vd: Lagrange, Stokes, Bessel), công thức, bài tập..." autocomplete="off">
+        <button type="button" class="btn btn-sm btn-ghost" data-close-modal>Esc</button>
+      </div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Local KaTeX (works 100% offline including file://) -->
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/contrib/auto-render.min.js"></script>
+
+  <!-- Curriculum & Extracted Data -->
+  <script src="data/extracted.js"></script>
+  <script src="data/curriculum.js"></script>
+  <script src="data/curriculum-part2.js"></script>
+  <script src="data/formulas.js"></script>
+
+  <!-- Interactive Visualizations & App -->
+  <script src="js/simulators.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
